@@ -32,6 +32,10 @@ var data = {
   brookies: [
     ["Brookie", "brownie + cookie 😍", 21.90, "Captura%20de%20tela%202026-11-26%20212707.png"]
   ],
+  cookies: [
+    ["Cookie de Kinder Bueno", "", 18],
+    ["Cookie de Nutella", "", 18]
+  ],
   bolo: [
     ["Fatia de Bolo", "500g • consultar sabor do dia no WhatsApp 💬", 25]
   ],
