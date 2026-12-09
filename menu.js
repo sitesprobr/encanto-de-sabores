@@ -34,7 +34,7 @@ var data = {
   ],
   cookies: [
     ["Cookie de Kinder Bueno", "", 18, "WhatsApp%20Image%202026-12-09%20at%209.30.34%20AM.jpeg"],
-    ["Cookie de Nutella", "", 18]
+    ["Cookie de Nutella", "", 18, "WhatsApp%20Image%202026-12-09%20at%209.30.35%20AM.jpeg"]
   ],
   bolo: [
     ["Fatia de Bolo", "500g • consultar sabor do dia no WhatsApp 💬", 25]
