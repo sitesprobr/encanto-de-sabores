@@ -33,7 +33,7 @@ var data = {
     ["Brookie", "brownie + cookie 😍", 21.90, "Captura%20de%20tela%202026-11-26%20212707.png"]
   ],
   cookies: [
-    ["Cookie de Kinder Bueno", "", 18],
+    ["Cookie de Kinder Bueno", "", 18, "WhatsApp%20Image%202026-12-09%20at%209.30.34%20AM.jpeg"],
     ["Cookie de Nutella", "", 18]
   ],
   bolo: [
